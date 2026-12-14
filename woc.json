@@ -1,0 +1,10 @@
+{
+  "name": "Vidz",
+  "tagline": "A timeline video editor with captions, effects, transitions and blend modes.",
+  "platform": "Windows",
+  "stack": "C++ 17, Qt 6, CMake",
+  "licence": "GPL-3.0",
+  "beta": false,
+  "group": null,
+  "site": "https://github.com/Web-Of-Code"
+}

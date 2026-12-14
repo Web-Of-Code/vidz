@@ -1,0 +1,13 @@
+Vidz is built with these projects, under their own licences:
+
+FFmpeg (GPL build, from gyan.dev)         GPL v3      https://ffmpeg.org
+Qt 6                                      LGPL v3     https://www.qt.io
+ONNX Runtime                              MIT         https://onnxruntime.ai
+DirectML                                  Microsoft   https://github.com/microsoft/DirectML
+Robust Video Matting (background model)   GPL v3      https://github.com/PeterL1n/RobustVideoMatting
+
+Captions and Enhance voice run in the separate WhisperX Python environment, which is not
+included. Enhance voice uses DeepFilterNet (MIT/Apache 2.0), Demucs (MIT) and pedalboard (GPL v3).
+
+This build is for personal use. Because it includes GPL components, distributing it to
+others would bring GPL obligations, including making the source available.
